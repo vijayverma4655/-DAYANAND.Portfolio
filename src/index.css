@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:ital,wght@0,400;0,500;1,400&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-brand-50: #ecffff;
+  --color-brand-100: #d1fbff;
+  --color-brand-200: #a3f7ff;
+  --color-brand-300: #70f2ff;
+  --color-brand-400: #3dedff;
+  --color-brand-500: #00eeff;
+  --color-brand-600: #00cce0;
+  --color-brand-700: #00a2b3;
+  --color-brand-800: #007885;
+  --color-brand-900: #004e57;
+}
+
+/* Base custom styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #081b29;
+  color: #f3f4f6;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Base custom utility classes */
+.neon-glow {
+  text-shadow: 0 0 10px rgba(0, 238, 255, 0.5), 0 0 20px rgba(0, 238, 255, 0.3);
+}
+
+.box-neon-glow {
+  box-shadow: 0 0 15px rgba(0, 238, 255, 0.4), inset 0 0 15px rgba(0, 238, 255, 0.2);
+}
+
+/* Typing cursor blinking */
+@keyframes blink {
+  50% { border-color: transparent }
+}
+
+.typewriter-cursor {
+  border-right: 2px solid #00eeff;
+  animation: blink 0.75s step-end infinite;
+}
+
+/* Custom fade effects */
+::selection {
+  background-color: rgba(0, 238, 255, 0.3);
+  color: #ffffff;
+}
+

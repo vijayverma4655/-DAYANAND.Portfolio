@@ -1,0 +1,8 @@
+{
+  "name": "Personal Portfolio",
+  "description": "A professionally crafted personal portfolio website showcasing Home, About, Skills, Experience, and Education sections, with clean animations and modern responsive designs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
